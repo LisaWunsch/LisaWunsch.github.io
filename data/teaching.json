@@ -1,15 +1,57 @@
-[
-  {
-    "title": "Introduction to Interesting Things",
-    "role": "Instructor",
-    "institution": "University of Somewhere",
-    "term": "Spring 2026",
-    "description": "An undergraduate introduction to the field, covering foundational concepts and hands-on methods."
-  },
-  {
-    "title": "Advanced Methods Seminar",
-    "role": "Teaching Assistant",
-    "institution": "Another University",
-    "term": "Fall 2023"
-  }
-]
+{
+  "institution": "University of Wuppertal",
+  "courses": [
+    {
+      "title": "Introduction to Quantitative Data Analysis with R",
+      "role": "Lecturer",
+      "term": "Summer 2027, two courses, scheduled"
+    },
+    {
+      "title": "Social Norms and Discrimination in Economic Contexts*",
+      "role": "Lecturer",
+      "term": "Summer 2027, scheduled"
+    },
+    {
+      "title": "Social Norms and Discrimination in Digital and Economic Contexts*",
+      "role": "Lecturer",
+      "term": "Winter 2026/27",
+      "pdfPath": "./docs/teaching/Seminarplan_KSOW12.pdf"
+    },
+    {
+      "title": "Dating and Partnership: Discussion of Empirical Studies*",
+      "role": "Lecturer",
+      "term": "Summer 2026",
+      "pdfPath": "./docs/teaching/Seminarplan_Dating_Partnerschaft.pdf",
+      "evaluation": [
+        { "label": "Overall Impression", "score": 1.2 }
+      ],
+      "links": [
+        { "label": "Student booklet (PDF, German)", "url": "./docs/teaching/Booklet_Dating_Partnerschaft.pdf" },
+        { "label": "Student booklet (online)", "url": "https://heyzine.com/flip-book/be3dc3370c.html" }
+      ]
+    },
+    {
+      "title": "Inequality, Norms, Discrimination – Experiments in Sociology*",
+      "role": "Lecturer",
+      "term": "Winter 2025/26",
+      "pdfPath": "./docs/teaching/Seminarplan_Exp_25_26.pdf",
+      "evaluation": [
+        { "label": "Overall Impression", "score": 1.6 }
+      ]
+    },
+    {
+      "title": "Inequality in the Digital Space – An Introduction to Computational Social Science*",
+      "role": "Lecturer",
+      "term": "Winter 2025/26",
+      "pdfPath": "./docs/teaching/Seminarplan_CSS_25_26.pdf",
+      "evaluation": [
+        { "label": "Overall Impression", "score": 1.5 }
+      ]
+    },
+    {
+      "title": "Introduction to Quantitative Data Analysis with Stata",
+      "role": "Tutor",
+      "term": "Winter 2022/23"
+    }
+  ]
+}

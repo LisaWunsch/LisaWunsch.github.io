@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lisa Wunsch — Teaching</title>
+  <meta name="description" content="Teaching of Lisa Wunsch" />
+  <script>
+    (function () {
+      if (localStorage.getItem('theme') === 'dark') {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Main navigation">
+      <a class="nav-name" href="./index.html">Lisa Wunsch</a>
+      <ul class="nav-links">
+        <li><a href="./index.html#about">About</a></li>
+        <li><a href="./research.html">Research</a></li>
+        <li><a href="./index.html#publications">Publications</a></li>
+        <li><a href="./index.html#news">News</a></li>
+        <li><a href="./teaching.html" aria-current="page">Teaching</a></li>
+        <li><a href="./cv.html">CV</a></li>
+        <li><a href="./index.html#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+        <button class="theme-toggle" id="theme-toggle" aria-label="Switch to dark mode">
+          <i class="fa-solid fa-moon" id="theme-icon"></i>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="teaching" class="section" hidden>
+      <h2>Teaching</h2>
+      <div id="teaching-container"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <script>document.write(new Date().getFullYear())</script> Lisa Wunsch · Site based on the <a href="https://github.com/mr-devs/cc-academic-website" target="_blank" rel="noopener">cc-academic-website</a> template</p>
+  </footer>
+
+  <script src="./js/utils.js"></script>
+  <script src="./js/teaching.js"></script>
+</body>
+</html>

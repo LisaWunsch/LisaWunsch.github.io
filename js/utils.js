@@ -93,15 +93,44 @@ const Site = {
 document.addEventListener("DOMContentLoaded", () => {
   const nav = document.querySelector(".site-nav");
   const toggle = document.querySelector(".nav-toggle");
-  if (!nav || !toggle) return;
-  toggle.addEventListener("click", () => {
-    const open = nav.classList.toggle("nav-open");
-    toggle.setAttribute("aria-expanded", String(open));
+  if (nav && toggle) {
+    toggle.addEventListener("click", () => {
+      const open = nav.classList.toggle("nav-open");
+      toggle.setAttribute("aria-expanded", String(open));
+    });
+    nav.querySelectorAll(".nav-links a").forEach((a) =>
+      a.addEventListener("click", () => {
+        nav.classList.remove("nav-open");
+        toggle.setAttribute("aria-expanded", "false");
+      })
+    );
+  }
+});
+
+// Light / dark theme toggle
+document.addEventListener("DOMContentLoaded", () => {
+  const btn = document.getElementById("theme-toggle");
+  const icon = document.getElementById("theme-icon");
+  if (!btn || !icon) return;
+
+  function applyTheme(dark) {
+    if (dark) {
+      document.documentElement.setAttribute("data-theme", "dark");
+      icon.className = "fa-solid fa-sun";
+      btn.setAttribute("aria-label", "Switch to light mode");
+    } else {
+      document.documentElement.removeAttribute("data-theme");
+      icon.className = "fa-solid fa-moon";
+      btn.setAttribute("aria-label", "Switch to dark mode");
+    }
+  }
+
+  // Reflect initial state set by the inline script in <head>
+  applyTheme(document.documentElement.getAttribute("data-theme") === "dark");
+
+  btn.addEventListener("click", () => {
+    const nowDark = document.documentElement.getAttribute("data-theme") === "dark";
+    applyTheme(!nowDark);
+    localStorage.setItem("theme", !nowDark ? "dark" : "light");
   });
-  nav.querySelectorAll(".nav-links a").forEach((a) =>
-    a.addEventListener("click", () => {
-      nav.classList.remove("nav-open");
-      toggle.setAttribute("aria-expanded", "false");
-    })
-  );
 });

@@ -6,16 +6,16 @@ A JSON-driven personal academic website: vanilla HTML/CSS/JS, no build step, dep
 
 **Content lives in `data/*.json`, never in HTML.** Each section of `index.html` is rendered client-side by a matching `js/*.js` module via the `Site.load` helper in `js/utils.js`. A section whose data file is missing, empty, or malformed hides itself silently.
 
-| Section | Data file | Renderer |
-| --- | --- | --- |
-| About/profile | `data/profile.json` | `js/profile.js` |
-| News | `data/news.json` | `js/news.js` |
-| Publications | `data/publications.json` | `js/publications.js` |
-| Working papers | `data/working_papers.json` | `js/working_papers.js` |
-| Ongoing projects | `data/ongoing_projects.json` | `js/ongoing_projects.js` |
-| Talks | `data/talks.json` | `js/talks.js` |
-| Software | `data/software.json` | `js/software.js` |
-| Teaching | `data/teaching.json` | `js/teaching.js` |
+| Section | Page | Data file(s) | Renderer |
+| --- | --- | --- | --- |
+| About/profile (+ research interests, publications/news teasers) | `index.html#about` | `data/profile.json` | `js/profile.js` |
+| Publications (merged, newest-year-first) | `index.html#publications` | `data/publications.json` + `data/working_papers.json` | `js/publications_home.js` |
+| News | `index.html#news` | `data/news.json` | `js/news.js` |
+| Contact (email + link icons) | `index.html#contact` | `data/profile.json` | `js/contact.js` |
+| Research (overview paragraphs + ongoing projects) | `research.html` | `data/profile.json` (`researchOverview`) + `data/ongoing_projects.json` | `js/research_overview.js` + `js/ongoing_projects.js` |
+| Teaching | `teaching.html` | `data/teaching.json` | `js/teaching.js` |
+| CV (sections incl. Conference Presentations & Invited Talks, + a live Teaching section) | `cv.html` | `data/cv.json` (+ `data/teaching.json`, read-only here) | `js/cv.js` |
+| Software *(not currently linked from nav)* | — | `data/software.json` | `js/software.js` |
 
 Schemas are documented in `.claude/skills/update-site-data/references/schemas.md`. If you change a schema or renderer, update that file in the same session.
 

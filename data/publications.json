@@ -1,20 +1,11 @@
 [
   {
-    "title": "A very important finding about an interesting phenomenon",
-    "authors": "Jane Placeholder, Collaborator One, Collaborator Two",
-    "publication": "Journal of Important Findings",
-    "year": "2025",
-    "url": "https://doi.org/10.0000/example.2025",
-    "pdfPath": "./docs/publications/2025_Placeholder_ImportantFinding/2025_Placeholder_ImportantFinding.pdf",
-    "bibPath": "./docs/publications/2025_Placeholder_ImportantFinding/cite.bib"
-  },
-  {
-    "title": "An earlier study that laid the groundwork",
-    "authors": "Jane Placeholder, Collaborator One",
-    "publication": "Proceedings of the Conference on Groundwork",
-    "year": "2024",
-    "url": "https://doi.org/10.0000/example.2024",
-    "pdfPath": "./docs/publications/2024_Placeholder_EarlierStudy/2024_Placeholder_EarlierStudy.pdf",
-    "bibPath": "./docs/publications/2024_Placeholder_EarlierStudy/cite.bib"
+    "title": "Does specialization pay off? Analyzing the link between research focus and academic career success",
+    "authors": "Lisa Wunsch, Isabel M. Habicht, Martin Schröder & Mark Lutter",
+    "publication": "Social Science Research",
+    "year": "2027",
+    "url": "https://doi.org/10.1016/j.ssresearch.2026.103475",
+    "pdfPath": "./docs/publications/2027_Wunsch_Specialization/2027_Wunsch_Specialization.pdf",
+    "bibPath": "./docs/publications/2027_Wunsch_Specialization/cite.bib"
   }
 ]

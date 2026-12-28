@@ -3,12 +3,28 @@
     "year": "2026",
     "items": [
       {
-        "type": "Preprint",
-        "htmltext": "New preprint: <a href='https://doi.org/10.48550/arXiv.0000.00000' target='_blank'>A new preprint that is currently under review</a>."
+        "type": "Publication",
+        "htmltext": "Our paper <a href=\"https://doi.org/10.1016/j.ssresearch.2026.103475\" target=\"_blank\" rel=\"noopener\">Does specialization pay off? Analyzing the link between research focus and academic career success</a> was published in <em>Social Science Research</em>."
+      },
+      {
+        "type": "General",
+        "htmltext": "Published a student booklet (in German), <a href=\"https://heyzine.com/flip-book/be3dc3370c.html\" target=\"_blank\" rel=\"noopener\">Was wissen wir über Dating und Partnerschaft? Sieben Fragen, sieben Antworten aus der Forschung</a>, created together with students from my seminar <em>Dating and Partnership: Discussion of Empirical Studies</em>."
+      },
+      {
+        "type": "Award",
+        "htmltext": "Received a PROMOS Scholarship for participation in the Summer Institute in Computational Social Science (SICSS-Stanford), DAAD, Federal Ministry of Education and Research."
+      },
+      {
+        "type": "Training",
+        "htmltext": "Participated in the <a href=\"https://sicss.io/2026/stanford/people\" target=\"_blank\" rel=\"noopener\">Summer Institute in Computational Social Science (SICSS-Stanford)</a>, Stanford University."
       },
       {
         "type": "Talk",
-        "htmltext": "Gave an invited talk at the <a href='https://example.edu' target='_blank'>Workshop on Interesting Things</a>."
+        "htmltext": "Presented at the <a href=\"https://www.linkedin.com/feed/update/urn:li:activity:7480367332544978945/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFZuYGkBEgHKjHtRKjdUvnWuK4QP8oGasZU\" target=\"_blank\" rel=\"noopener\">18th Annual Conference of the International Network of Analytical Sociology (INAS)</a>, University of Oxford."
+      },
+      {
+        "type": "Training",
+        "htmltext": "Participated in the <a href=\"https://www.linkedin.com/feed/update/urn:li:activity:7475300790186778624/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFZuYGkBEgHKjHtRKjdUvnWuK4QP8oGasZU\" target=\"_blank\" rel=\"noopener\">FReDA Summer School</a>, Humboldt University of Berlin."
       }
     ]
   },
@@ -16,8 +32,78 @@
     "year": "2025",
     "items": [
       {
-        "type": "Publication",
-        "htmltext": "Our paper <a href='https://doi.org/10.0000/example.2025' target='_blank'>A very important finding about an interesting phenomenon</a> was published in <em>Journal of Important Findings</em>."
+        "type": "Media",
+        "htmltext": "Interviewed for a <a href=\"https://www.fabu.uni-wuppertal.de/de/foerderpreise-der-fabu/podcast-ausgezeichnet-2024/\" target=\"_blank\" rel=\"noopener\">podcast episode</a> and a <a href=\"https://www.wz.de/nrw/wuppertal/der-schluessel-zur-professur-breites-wissen-statt-enger-spezialisierung_aid-122850467\" target=\"_blank\" rel=\"noopener\">news article</a> (both in German) about the FABU Young Talent Award for my Bachelor's thesis."
+      },
+      {
+        "type": "Award",
+        "htmltext": "Received an EUI Scholarship for participation in the EUI-SPS Summer Academy 2025."
+      },
+      {
+        "type": "Training",
+        "htmltext": "Participated in the <a href=\"https://www.eui.eu/news-hub?id=sps-summer-academy-2025-fostering-dialogue-on-democracy-and-global-issues\" target=\"_blank\" rel=\"noopener\">EUI-SPS Summer Academy</a> on Democracy, Society &amp; Foreign Affairs, European University Institute."
+      },
+      {
+        "type": "Training",
+        "htmltext": "Participated in the GESIS Spring Seminar 2025: Field Experiments, GESIS Leibniz Institute for the Social Sciences, Cologne."
+      },
+      {
+        "type": "Talk",
+        "htmltext": "Invited to present research on \"Does Specialization Pay Off?\" at the AS Get Together, Academy of Sociology (online)."
+      },
+      {
+        "type": "Award",
+        "htmltext": "Received a PROMOS Scholarship for participation in the Global School in Empirical Research Methods, DAAD, Federal Ministry of Education and Research."
+      },
+      {
+        "type": "Training",
+        "htmltext": "Participated in the Global School in Empirical Research Methods, University of Ljubljana / University of St. Gallen."
+      }
+    ]
+  },
+  {
+    "year": "2024",
+    "items": [
+      {
+        "type": "Talk",
+        "htmltext": "Presented at the Venice Seminar, Venice International University &amp; Academy of Sociology."
+      },
+      {
+        "type": "Talk",
+        "htmltext": "Presented at the Computational Sociology conference, University of Bremen."
+      },
+      {
+        "type": "Award",
+        "htmltext": "Received the FABU Young Talent Award (€1,500) for my Bachelor's thesis, University of Wuppertal. Listen to the <a href=\"https://fabu.uni-wuppertal.de/de/foerderpreise-der-fabu/podcast-ausgezeichnet-2024/\" target=\"_blank\" rel=\"noopener\">podcast</a> or read the <a href=\"https://www.wz.de/nrw/wuppertal/der-schluessel-zur-professur-breites-wissen-statt-enger-spezialisierung_aid-122850467\" target=\"_blank\" rel=\"noopener\">press article</a> (in German)."
+      },
+      {
+        "type": "Training",
+        "htmltext": "Participated in the GESIS Summer School in Survey Methodology, GESIS Leibniz Institute for the Social Sciences, Cologne."
+      },
+      {
+        "type": "Award",
+        "htmltext": "Received a PROMOS Scholarship for participation in the Essex Summer School in Social Science Data Analysis, DAAD, Federal Ministry of Education and Research."
+      },
+      {
+        "type": "Training",
+        "htmltext": "Participated in the Essex Summer School in Social Science Data Analysis, University of Essex."
+      },
+      {
+        "type": "Talk",
+        "htmltext": "Presented at the 16th Annual Conference of the International Network of Analytical Sociology (INAS), University of Leipzig."
+      }
+    ]
+  },
+  {
+    "year": "2023",
+    "items": [
+      {
+        "type": "Award",
+        "htmltext": "Received the Deutschlandstipendium (German Public-Private Scholarship), Federal Ministry of Education and Research."
+      },
+      {
+        "type": "Training",
+        "htmltext": "Internship at the German Federal Statistical Office (DESTATIS), Wiesbaden."
       }
     ]
   }

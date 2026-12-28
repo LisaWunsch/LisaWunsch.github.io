@@ -39,7 +39,7 @@ canvas in `js/main.js` (1280×760 works well), fade transitions, and linear
 navigation.
 
 Mark the template unlisted: `<meta name="robots" content="noindex">`, and do not
-add it to `data/talks.json`.
+add it to the CV's "Conference Presentations & Invited Talks" section in `data/cv.json`.
 
 ## 3. Default format catalog
 

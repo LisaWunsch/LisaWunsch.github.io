@@ -59,5 +59,5 @@ Rules that keep decks consistent:
 
 ### 5. Wire up and hand off
 
-- Ask the user (with AskUserQuestion) whether to add the talk to the talks listing page now. If yes, add it to `data/talks.json` via the `update-site-data` skill (don't edit that file directly from here); if no, remind them the deck is live-but-unlinked until it's added.
+- Ask the user (with AskUserQuestion) whether to add the talk to the CV's "Conference Presentations & Invited Talks" section now. If yes, add an entry to `data/cv.json` via the `update-site-data` skill (don't edit that file directly from here); if no, remind them the deck is live-but-unlinked until it's added.
 - Remind the user to review the deck locally at `/talks/YYYY_shortname/` (the `preview-site` skill serves the site) — and that pushing to the deployed branch publishes it immediately.

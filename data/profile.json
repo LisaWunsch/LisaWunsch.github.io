@@ -1,16 +1,22 @@
 {
-  "name": "Dr. Jane Placeholder",
-  "title": "Assistant Professor of Something Interesting",
-  "affiliation": "University of Somewhere",
-  "photoPath": "./assets/images/headshot.svg",
+  "name": "Lisa Wunsch",
+  "title": "Research Associate & PhD Student",
+  "affiliation": "University of Wuppertal",
+  "photoPath": "./assets/images/headshot.jpg",
   "bio": [
-    "I am a researcher studying interesting things. My work combines methods from one field with questions from another to understand how the world works.",
-    "Before joining the University of Somewhere, I completed my Ph.D. at Another University, where I was advised by Prof. Great Mentor."
+    "I'm a <a href=\"https://sociology.uni-wuppertal.de/de/team/lisa-wunsch/\" target=\"_blank\" rel=\"noopener\">Research Associate and PhD student</a> in Sociology at the University of Wuppertal, Germany. My research examines broader patterns of social inequality, with a particular focus on (academic) labor markets and partnership dynamics. Methodologically, I use experimental and computational approaches."
   ],
+  "researchOverview": [
+    "Coming soon."
+  ],
+  "topics": ["Social and Gender Inequality", "Labor Market Dynamics", "Family Sociology"],
+  "methods": ["Experiments", "Computational Social Science", "Longitudinal Data Analysis"],
+  "email": "wunsch[at]uni-wuppertal.de",
   "links": [
-    { "label": "Google Scholar", "url": "https://scholar.google.com/" },
-    { "label": "GitHub", "url": "https://github.com/" },
-    { "label": "CV", "url": "./docs/cv.pdf" },
-    { "label": "Email", "url": "mailto:jane@example.edu" }
+    { "label": "Google Scholar", "url": "https://scholar.google.com/citations?user=tiY4irYAAAAJ&hl=de", "icon": "fa-brands fa-google-scholar" },
+    { "label": "ORCID", "url": "https://orcid.org/0009-0004-1061-9728", "icon": "fa-brands fa-orcid" },
+    { "label": "Bluesky", "url": "https://bsky.app/profile/lisawunsch.bsky.social", "icon": "fa-brands fa-bluesky" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/lisa-wunsch-3a1763345", "icon": "fa-brands fa-linkedin" },
+    { "label": "GitHub", "url": "https://github.com/LisaWunsch", "icon": "fa-brands fa-github" }
   ]
 }

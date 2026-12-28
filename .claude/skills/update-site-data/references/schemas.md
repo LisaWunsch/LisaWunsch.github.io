@@ -6,7 +6,7 @@ Schemas and examples for every file under `data/`. Optional fields are marked; e
 
 ## data/profile.json — name, bio, links
 
-Object. Rendered by `js/profile.js` (also sets the page title, nav name, and footer).
+Object. Rendered by `js/profile.js` (also sets the page title, nav name, and footer); `researchOverview` is rendered separately by `js/research_overview.js` into `research.html`; `email`/`links` are also rendered by `js/contact.js` (the homepage Contact section — no separate data file).
 
 ```json
 {
@@ -15,22 +15,32 @@ Object. Rendered by `js/profile.js` (also sets the page title, nav name, and foo
   "affiliation": "University of Somewhere",
   "photoPath": "./assets/images/headshot.svg",
   "bio": [
-    "First paragraph of the bio.",
-    "Second paragraph of the bio."
+    "Short intro paragraph for the About section."
   ],
+  "researchOverview": [
+    "<strong>Research Area One.</strong> A longer paragraph describing this research area, shown on research.html (not the About page).",
+    "<strong>Research Area Two.</strong> Another paragraph."
+  ],
+  "topics": ["Topic One", "Topic Two", "Topic Three"],
+  "methods": ["Method One", "Method Two"],
+  "email": "jane[at]example.edu",
   "links": [
-    { "label": "Google Scholar", "url": "https://scholar.google.com/..." },
-    { "label": "Email", "url": "mailto:jane@example.edu" }
+    { "label": "Google Scholar", "url": "https://scholar.google.com/...", "icon": "fa-brands fa-google-scholar" },
+    { "label": "GitHub", "url": "https://github.com/...", "icon": "fa-brands fa-github" }
   ]
 }
 ```
 
-- `bio` is an array of paragraphs.
+- `bio` is an array of paragraphs — keep this short; it's the About-page intro only.
+- `researchOverview` is an array of paragraphs (same HTML conventions as `bio`) rendered at the top of `research.html`, above "Ongoing Projects". Use this for longer descriptions of research areas/agendas so the About page stays short and the "Research interests" block sits close to the top.
 - Optional: `photoPath` (omit to render without a photo).
+- `topics` renders as the "Research interests" columns on the About section (3 columns matches the current layout best; `js/profile.js` renders however many are given). `methods` renders as the "Methods" line beneath.
+- `email` is deliberately obfuscated (e.g. `name[at]domain.edu`) to avoid spam bots; it is NOT used as a `mailto:` link. Put a real `mailto:` in `links` instead if you want a clickable email.
+- `links[].icon` is a Font Awesome / Academicons class string, rendered as a circular icon button.
 
 ## data/publications.json — published papers
 
-Array, ordered by year (newest first). Rendered by `js/publications.js`.
+Array, ordered by year (newest first). On the homepage, rendered together with `data/working_papers.json` as one "Publications" section (`js/publications_home.js`, merged and re-sorted by year); `js/publications.js` is kept for a dedicated/standalone use if ever needed.
 
 ```json
 {
@@ -50,7 +60,7 @@ Array, ordered by year (newest first). Rendered by `js/publications.js`.
 
 ## data/working_papers.json — preprints / under review
 
-Array, newest first. Rendered by `js/working_papers.js`.
+Array, newest first. On the homepage, merged into the "Publications" section alongside `data/publications.json` (see above). `js/working_papers.js` is kept for a dedicated/standalone use if ever needed.
 
 ```json
 {
@@ -92,21 +102,33 @@ Array of year groups, newest year first; items within a year are newest first. R
   - Media: `<a>Outlet</a> covered our paper <a>Title</a>.`
   - Tool: `Created <a><code>name</code></a> — description.`
 
-## data/talks.json — talks and presentations
+## data/cv.json — academic CV
 
-Array, newest first. Rendered by `js/talks.js`.
+Object with `pdfPath` (optional, `null` if no PDF yet — no placeholder text is shown when absent) and a `sections` array, each `{heading, entries}`. Rendered by `js/cv.js` into `cv.html`.
 
 ```json
 {
-  "title": "A very important finding about an interesting phenomenon",
-  "location": "Workshop on Interesting Things, University of Somewhere",
-  "date": "2026",
-  "link": "https://example.edu"
+  "pdfPath": null,
+  "sections": [
+    {
+      "heading": "Positions",
+      "entries": [
+        {
+          "period": "10/2025 \u2013 present",
+          "title": "Research Associate",
+          "institution": "Department of Example, University of Somewhere",
+          "note": "Optional extra detail"
+        }
+      ]
+    }
+  ]
 }
 ```
 
-- `date` is a year string (a fuller date like `"March 2026"` also works).
-- Optional: `link` (title renders as plain text without it).
+- Each entry's fields are all optional: `period` (left column), `title`, `institution`, `note`, `links` (array of `{label, url}`, same convention as `teaching.json`'s `links`), `pdfPath` (makes `title` a link, e.g. for a Teaching entry's syllabus, or a publication's DOI/URL) — shown in that order. An entry with no `period` (e.g. a membership) simply omits the left column.
+- A section with an empty `entries` array is skipped.
+- Conference talks and invited presentations live directly in a `sections` entry here — conventionally headed `"Conference Presentations & Invited Talks"` — using the same `{period, title, institution}` shape (`institution` holds the location/venue). There is no separate talks data file; `data/cv.json` is the single source of truth for talks.
+- Publications and Teaching are NOT duplicated as `sections` entries — `js/cv.js` fetches `data/publications.json` + `data/working_papers.json` (merged/sorted newest-first, same as the homepage) and `data/teaching.json` live, and renders them as two additional cv-sections: "Publications" is inserted right after "Degrees", and "Teaching" is appended at the very end. Edit those data files (or the matching dedicated page) to change what appears on the CV — don't add publication/teaching entries directly into `cv.json`.
 
 ## data/software.json — software and tools
 
@@ -122,7 +144,7 @@ Array. Rendered by `js/software.js`.
 
 ## data/ongoing_projects.json — ongoing projects
 
-Array. Rendered by `js/ongoing_projects.js`.
+Array. Rendered by `js/ongoing_projects.js` into `research.html` (nav label "Research").
 
 ```json
 {
@@ -133,19 +155,32 @@ Array. Rendered by `js/ongoing_projects.js`.
 
 ## data/teaching.json — courses taught
 
-Array, newest first. Rendered by `js/teaching.js`.
+Object with `institution` and a `courses` array (newest first). Rendered by `js/teaching.js`.
 
 ```json
 {
-  "title": "Introduction to Interesting Things",
-  "role": "Instructor",
   "institution": "University of Somewhere",
-  "term": "Spring 2026",
-  "description": "An undergraduate introduction to the field."
+  "courses": [
+    {
+      "title": "Introduction to Interesting Things",
+      "role": "Instructor",
+      "term": "Spring 2026",
+      "description": "An undergraduate introduction to the field.",
+      "pdfPath": "./docs/teaching/Seminarplan_Interesting.pdf",
+      "evaluation": [
+        { "label": "Overall Impression", "score": 1.5 }
+      ],
+      "links": [
+        { "label": "Student booklet (PDF)", "url": "./docs/teaching/Booklet_Interesting.pdf" },
+        { "label": "Student booklet (online)", "url": "https://example.com/booklet" }
+      ]
+    }
+  ]
 }
 ```
 
-- Optional: `description`.
+- Optional: `description`, `pdfPath` (links the course title to its syllabus PDF), `evaluation` (array of `{label, score}`; a `score` triggers the "1 (best) – 5 (worst)" footnote), `links` (array of `{label, url}` for extra course materials — e.g. a student-produced booklet or external resource — rendered under the course using the same style as paper PDF/BibTeX links).
+- A `*` in `title` triggers the "Newly developed course" footnote.
 
 ## docs/publications/ directory convention
 
